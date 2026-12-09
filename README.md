@@ -1,4 +1,4 @@
-// Inside main accept loop:
+JUST wanted to say hello// Inside main accept loop:
 int *new_sock = malloc(sizeof(int));
 if (new_sock == NULL) {
     perror("malloc failed");
